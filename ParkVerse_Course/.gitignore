@@ -1,0 +1,5 @@
+build*/
+*.user
+park-data.txt
+test-data.txt
+*.exe

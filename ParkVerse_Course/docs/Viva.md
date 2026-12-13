@@ -1,0 +1,11 @@
+# Viva preparation — console edition
+- Start at src/main.cpp: menu, input validation, role check, save after operations.
+- Park stores visitors and rides in fixed arrays; hash checks duplicate IDs; AVL checks ride IDs before array lookup.
+- List modes use head/tail and next; doubly linked adds prev; circular connects tail to head; linked stack inserts at head; linked queue appends at tail.
+- BST uses recursive insert/delete; AVL updates height and rotates when balance exceeds one. Sorted insertion makes ordinary BST tall.
+- Regular queue is circular array; priority queue shifts entries. Two VIP turns maximum while regular visitors wait.
+- Graph adjacency matrix: BFS uses queue, DFS recursion, Dijkstra selects minimum unvisited distance. O(V²) for these matrix implementations.
+- Leaderboard uses insertion sort on indices. Bubble and merge sort, linear and binary search are tested separately.
+- Counts tracks actual Node constructor/destructor calls; 250 seeded nodes and 200-node stress test. Explain active = created minus deleted.
+- FileManager writes tagged text records; local demo passwords are plaintext, not production security.
+- Limitations: park-wide queues, generated map, limited undo, approximate ride revenue, Windows not tested.
